@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # STUDYNOTION
 
 StudyNotion is a comprehensive educational platform aimed at providing a seamless experience for students and educators alike. It offers a range of features that facilitate learning, collaboration, and resource sharing.
@@ -194,3 +195,6 @@ For any queries or suggestions, feel free to contact the authors:
 ## ACKNOWLEDGEMENT
 
 We would like to acknowledge the invaluable support and inspiration from the open-source community and various educational platforms that motivated us to develop StudyNotion.
+=======
+# STUDYNOTION
+>>>>>>> 6c8d189d6db11847d9907e4df5ac076184338a0a
