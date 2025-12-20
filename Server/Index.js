@@ -1,23 +1,14 @@
 const express = require("express");
 const app = express();
-
-
-
-
 const userRoutes = require("./Route/User");
 const profileRoutes = require("./Route/Profile");
 const courseRoutes = require("./Route/Course");
 const paymentRoutes = require("./Route/Payment");
 const contactUsRoute = require("./Route/Contact");
 const database = require("./Configuration/Database");
-
-
 const cookieParser = require("cookie-parser");
 const cors = require("cors");
-
 const { cloudinaryConnect } = require("./Configuration/Cloudinary");
-
-
 const fileUpload = require("express-fileupload");
 const dotenv = require("dotenv");
 
@@ -30,7 +21,7 @@ dotenv.config();
 
 database.connect();
 
-//middleware 
+
 app.use(express.json());
 app.use(cookieParser());
 app.use(
@@ -56,8 +47,6 @@ app.use("/api/v1/course", courseRoutes);
 app.use("/api/v1/payment", paymentRoutes);
 app.use("/api/v1/reach", contactUsRoute);
 
-
-//default route
 
 app.get("/", (req, res) => {
 	return res.json({

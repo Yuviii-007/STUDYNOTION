@@ -20,13 +20,11 @@ exports.resetPasswordToken = async (req, res) => {
         token: token,
         resetPasswordExpires: Date.now() + 3600000,
       },
-      { new: true }  
+      { new: true }
     )
     console.log("DETAILS", updatedDetails)
 
     // const url = `http://localhost:3000/update-password/${token}`
-
-    //yaha pr mera vala link dalega jo generate hua hai phir dubara se deploy hogi website
     const url = `https://studynotion-edtech-project.vercel.app/update-password/${token}`
 
     await mailSender(
